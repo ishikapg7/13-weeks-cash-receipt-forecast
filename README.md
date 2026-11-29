@@ -56,8 +56,6 @@ For the forecast made on 2025-06-02, covering the next 4 weeks, with the learned
 
 ## What I found
 
-> *Rewrite each point in your own words. Delete any you cannot explain.*
-
 1. **Learning customer delays helps most in the first week.** Horizon-1 error fell from 1.228 to 0.204. The naive method treated all overdue invoices as arriving immediately, which badly over-forecast week 1.
 2. **Small samples mislead.** With 10 invoices per customer, an erratic payer's average delay was 17.7 days instead of the true 5, and another customer's looked late when they were actually early. With 100 invoices per customer, the learned averages matched the true habits.
 3. **Beyond about 8 weeks, the forecast has nothing to work with.** It only knows about invoices that already exist, so cash from future invoices is invisible, and error is exactly 1.0 from horizon 9 onward.
